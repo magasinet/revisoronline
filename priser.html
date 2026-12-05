@@ -23,8 +23,8 @@
   </script>
   <meta charset="utf-8">
   <meta content="width=device-width, initial-scale=1.0" name="viewport">
-  <title>Våra priser | Digitalbok</title>
-  <meta content="Undersök våra priser för löpande bokföring och övriga tjänster." name="description">
+  <title>Priser för bokföring, lön och bokslut | Digitalbok</title>
+  <meta content="Jämför Digitalboks priser för bokföring till fast månadspris. Se vad som ingår i paketen för löpande redovisning och vad årsavslut och tillägg kostar." name="description">
   <!--<meta content="" name="keywords"> -->
 <!--nya csp som funkar 2026-07-23-->
   <meta http-equiv="Content-Security-Policy"
@@ -108,6 +108,30 @@
   <link href="assets/css/main.css?v=0f8d259ad2af" rel="stylesheet">
 
   <link rel="canonical" href="https://digitalbok.se/priser.html">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Hem",
+          "item": "https://digitalbok.se/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Priser",
+          "item": "https://digitalbok.se/priser.html"
+        }
+      ]
+    }
+  ]
+}
+  </script>
 </head>
 
 <body class="price-page">
@@ -149,7 +173,7 @@
     <!-- Page Title -->
     <div class="page-title dark-background" data-aos="fade" style="background-image: url();">
       <div class="container">
-        <h1>Priser</h1>
+        <h1>Bokföringspriser</h1>
         <nav class="breadcrumbs">
           <ol>
             <li><a href="/">Hem</a></li>
@@ -164,7 +188,8 @@
 
         <!-- Section Title -->
         <div class="container section-title" data-aos="fade-up">
-          <h2>Priser löpande bokföring</h2>
+          <h2>Löpande bokföring till fast pris</h2>
+          <p>Jämför paketen efter omsättning, antal verifikationer och antal anställda. <a href="#alt-pricing">Årsavslut</a> prissätts separat. Se även <a href="#tillaggsavgifter">vilka tillägg som kan tillkomma</a>.</p>
         </div><!-- End Section Title -->
   
         <div class="container">
@@ -227,7 +252,7 @@
   
         <!-- Section Title -->
         <div class="container section-title" data-aos="fade-up">
-          <h2>Övriga tjänster</h2>
+          <h2>Årsavslut och rådgivning</h2>
         </div><!-- End Section Title -->
   
         <div class="container">
@@ -305,7 +330,7 @@
       <!-- Section Title -->
       <div class="container section-title" data-aos="fade-up">
         <h2>Vanliga frågor och svar</h2>
-        <p>Här har vi samlat vanliga frågor och svar.</p>
+        <p>Priserna ovan gäller de angivna paketen. Driver du ett konsultbolag? <a href="blogg/redovisning-konsultbolag.html">Se upplägget för konsulter</a>.</p>
       </div><!-- End Section Title -->
 
       <div class="container">
@@ -363,7 +388,7 @@
 
               <div class="faq-item" data-aos="fade-up" data-aos-delay="600">
                 <i class="faq-icon bi bi-question-circle"></i>
-                <h3>Finns det några tilläggsavgifter?</h3>
+                <h3 id="tillaggsavgifter">Finns det några tilläggsavgifter?</h3>
                 <div class="faq-content">
                   <p>Vill ni ha tillgång till ett faktureringsprogram tillkommer en avgift på 159 kr per månad exklusive moms. Vill ni ha en aktiv bankkoppling brukar bankerna ta ut en månadsavgift. Vill ni skicka och ta emot e-fakturor kostar det 3,90 kr per faktura exklusive moms.</p>
                 </div>
