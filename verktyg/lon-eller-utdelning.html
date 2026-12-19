@@ -105,6 +105,7 @@
 
   <!-- Main CSS File -->
   <link href="/assets/css/main.css?v=0f8d259ad2af" rel="stylesheet">
+  <link href="/assets/css/kalkylator-bekraftelse.css" rel="stylesheet">
 
   <link rel="canonical" href="https://digitalbok.se/verktyg/lon-eller-utdelning.html">
   <script type="application/ld+json">
@@ -206,12 +207,15 @@
                   <p><strong>Vad får du kvar om bolaget använder samma belopp till extra lön eller utdelning? Jämför nettobelopp och skatter för 2026 och 2027.</strong></p>
                   <p>Exempelvärdena går att ändra. Beräkningen sker lokalt i din webbläsare.</p>
                   <noscript><p>Aktivera JavaScript för att använda kalkylatorn. Beräkningsunderlaget finns längre ner.</p></noscript>
-                  <h2>Gäller grundmodellen för dig?</h2>
-                  <p id="comparison-scope-help">Kalkylen gäller dig som är ensamägare i ett fåmansföretag, har kvalificerade aktier och omfattas av full svensk arbetsgivaravgift på den extra lönen. Hela beloppet som återstår efter bolagsskatt antas tillfalla dig som utdelning. Lön med nedsatt arbetsgivaravgift, extra pension, semesterkostnad och andra tillägg ingår inte.</p>
-                  <div class="form-check">
-                    <input class="form-check-input" type="checkbox" id="comparison-scope" aria-describedby="comparison-scope-help" disabled>
-                    <label class="form-check-label" for="comparison-scope">Jag är ensamägare, har kvalificerade aktier och omfattas av full arbetsgivaravgift</label>
-                  </div>
+                  <section class="calculator-confirmation" aria-labelledby="comparison-scope-heading">
+                    <h2 id="comparison-scope-heading">Bekräfta innan du beräknar</h2>
+                    <p id="comparison-scope-help">Kalkylen gäller dig som är ensamägare i ett fåmansföretag, har kvalificerade aktier och omfattas av full svensk arbetsgivaravgift på den extra lönen. Hela beloppet som återstår efter bolagsskatt antas tillfalla dig som utdelning. Lön med nedsatt arbetsgivaravgift, extra pension, semesterkostnad och andra tillägg ingår inte.</p>
+                    <p id="comparison-scope-instruction">Resultatet visas först när du har kryssat i rutan.</p>
+                    <label for="comparison-scope">
+                      <input class="form-check-input" type="checkbox" id="comparison-scope" aria-describedby="comparison-scope-help comparison-scope-instruction" disabled>
+                      <strong>Jag är ensamägare, har kvalificerade aktier och omfattas av full arbetsgivaravgift.</strong>
+                    </label>
+                  </section>
 
                   <fieldset id="comparison-fields" class="mt-4" disabled>
                     <legend>Uppgifter för jämförelsen</legend>
@@ -236,7 +240,13 @@
                       <div class="col-sm-6">
                         <label class="form-label" for="dividend-allowance">Tillgängligt gränsbelopp för utdelning (kr)</label>
                         <input class="form-control" id="dividend-allowance" type="number" inputmode="decimal" min="0" max="1000000000" step="0.01" value="100000" aria-describedby="dividend-allowance-help" required>
-                        <div class="form-text" id="dividend-allowance-help">Ange hur mycket av ditt gränsbelopp som finns kvar för den tänkta utdelningen.</div>
+                        <div class="form-text bg-light border rounded p-2 mt-2" id="dividend-allowance-help">
+                          <strong class="d-block mb-1" id="dividend-base-amount" aria-live="polite">Grundbelopp 2026: 322 400 kr</strong>
+                          Grundbeloppet gäller vid 100 % ägande i ett enda fåmansföretag, förutsatt att villkoren är uppfyllda.
+                          Ange hur mycket av ditt gränsbelopp som finns kvar för den tänkta utdelningen.
+                          Gränsbeloppet är ditt skattemässiga utrymme för utdelning till 20 procents skatt.
+                          <a href="/verktyg/gransbelopp-utdelning.html">Beräkna ditt gränsbelopp enligt 3:12</a>.
+                        </div>
                       </div>
                     </div>
                   </fieldset>

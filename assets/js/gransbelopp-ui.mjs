@@ -14,10 +14,8 @@ function update(announce = false) {
     label.textContent = wageYear;
   }
   result.hidden = true;
-  if (scope.value !== "supported") {
-    status.textContent = scope.value === "outside"
-      ? "Det här fallet kräver en individuell beräkning."
-      : "Bekräfta först om grundmodellen gäller för dig.";
+  if (!scope.checked) {
+    status.textContent = "Bekräfta först om grundmodellen gäller för dig.";
     return;
   }
 

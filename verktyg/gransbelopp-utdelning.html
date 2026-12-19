@@ -105,6 +105,7 @@
 
   <!-- Main CSS File -->
   <link href="/assets/css/main.css?v=0f8d259ad2af" rel="stylesheet">
+  <link href="/assets/css/kalkylator-bekraftelse.css" rel="stylesheet">
 
   <link rel="canonical" href="https://digitalbok.se/verktyg/gransbelopp-utdelning.html">
   <script type="application/ld+json">
@@ -207,14 +208,15 @@
                   <p>Beloppen är exempelvärden som du kan ändra. Uppgifterna behandlas lokalt i din webbläsare.</p>
                   <noscript><p>Aktivera JavaScript för att använda kalkylatorn. Beräkningsreglerna finns längre ner.</p></noscript>
 
-                  <h2>Gäller grundmodellen för dig?</h2>
-                  <p id="scope-help">Välj ja om du har kvalificerade aktier i ett enda fåmansföretag med ett aktieslag, ägde dem vid inkomstårets ingång och hade oförändrat ägande under föregående kalenderår. Företaget ska sakna dotterföretag och får inte ha haft några under föregående kalenderår. Välj nej om något villkor inte är uppfyllt eller om löneutrymmet ska beräknas gemensamt. Reglerna om gemensamt lönebaserat utrymme för makar omfattar även registrerade partner och sambor som tidigare varit gifta med varandra eller har eller har haft gemensamma barn.</p>
-                  <label class="form-label" for="calculation-scope">Uppfyller du samtliga villkor?</label>
-                  <select class="form-select" id="calculation-scope" aria-describedby="scope-help" disabled>
-                    <option value="">Välj ett alternativ</option>
-                    <option value="supported">Ja, samtliga villkor är uppfyllda</option>
-                    <option value="outside">Nej eller osäker</option>
-                  </select>
+                  <section class="calculator-confirmation" aria-labelledby="calculation-scope-heading">
+                    <h2 id="calculation-scope-heading">Bekräfta innan du beräknar</h2>
+                    <p id="scope-help">Grundmodellen gäller om du har kvalificerade aktier i ett enda fåmansföretag med ett aktieslag, ägde dem vid inkomstårets ingång och hade oförändrat ägande under föregående kalenderår. Företaget ska sakna dotterföretag och får inte ha haft några under föregående kalenderår. Lämna rutan tom om något villkor inte är uppfyllt eller om löneutrymmet ska beräknas gemensamt. Reglerna om gemensamt lönebaserat utrymme för makar omfattar även registrerade partner och sambor som tidigare varit gifta med varandra eller har eller har haft gemensamma barn.</p>
+                    <p id="calculation-scope-instruction">Resultatet visas först när du har kryssat i rutan.</p>
+                    <label for="calculation-scope">
+                      <input class="form-check-input" type="checkbox" id="calculation-scope" aria-describedby="scope-help calculation-scope-instruction" disabled>
+                      <strong>Jag bekräftar att samtliga villkor för grundmodellen är uppfyllda.</strong>
+                    </label>
+                  </section>
 
                   <fieldset id="gransbelopp-fields" class="mt-4" disabled>
                     <legend>Uppgifter för beräkningen</legend>
