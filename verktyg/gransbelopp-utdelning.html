@@ -208,7 +208,7 @@
                   <noscript><p>Aktivera JavaScript för att använda kalkylatorn. Beräkningsreglerna finns längre ner.</p></noscript>
 
                   <h2>Gäller grundmodellen för dig?</h2>
-                  <p id="scope-help">Välj ja om du har kvalificerade aktier i ett enda fåmansföretag med ett aktieslag, ägde dem vid inkomstårets ingång och hade oförändrat ägande under föregående kalenderår. Välj nej om makar ska beräkna löneutrymme gemensamt, om koncernen förändrats eller om något annat villkor inte är uppfyllt.</p>
+                  <p id="scope-help">Välj ja om du har kvalificerade aktier i ett enda fåmansföretag med ett aktieslag, ägde dem vid inkomstårets ingång och hade oförändrat ägande under föregående kalenderår. Företaget ska sakna dotterföretag och får inte ha haft några under föregående kalenderår. Välj nej om något villkor inte är uppfyllt eller om löneutrymmet ska beräknas gemensamt. Reglerna om gemensamt lönebaserat utrymme för makar omfattar även registrerade partner och sambor som tidigare varit gifta med varandra eller har eller har haft gemensamma barn.</p>
                   <label class="form-label" for="calculation-scope">Uppfyller du samtliga villkor?</label>
                   <select class="form-select" id="calculation-scope" aria-describedby="scope-help" disabled>
                     <option value="">Välj ett alternativ</option>
@@ -235,7 +235,7 @@
                       <div class="col-sm-6">
                         <label class="form-label" for="annual-payroll">Företagets totala löneunderlag (kr)</label>
                         <input class="form-control" id="annual-payroll" type="number" inputmode="decimal" min="0" max="1000000000000" step="0.01" value="0" aria-describedby="annual-payroll-help" required>
-                        <div class="form-text" id="annual-payroll-help">Kvalificerande kontanta löner under <span data-wage-year>2025</span>. Ange hela underlaget före din ägarandel, inklusive kvalificerande löner i oförändrade dotterföretag där de får räknas med. Förmåner ingår inte.</div>
+                        <div class="form-text" id="annual-payroll-help">Kvalificerande kontanta löner under <span data-wage-year>2025</span>. Ange hela det egna företagets underlag före din ägarandel. Förmåner ingår inte.</div>
                       </div>
                       <div class="col-sm-6">
                         <label class="form-label" for="related-salary">Din eller en närståendes lön (kr)</label>
@@ -283,7 +283,7 @@
                   <p>Gränsbeloppet anger hur stor utdelning som kan beskattas med 20 procent. Bolagets möjliga utdelning behöver bedömas separat, bland annat utifrån fritt eget kapital och försiktighetsregeln.</p>
 
                   <h2>Myndighetskällor</h2>
-                  <p>Regelvärdena i kalkylatorn behöver verifieras mot myndighetskällorna innan ett faktagranskningsdatum anges.</p>
+                  <p>Regelvärdena faktagranskades mot Skatteverket och Riksgälden den <time datetime="2026-12-19">19 december 2026</time>.</p>
                   <ul>
                     <li><a href="https://www.skatteverket.se/foretag/drivaforetag/foretagsformer/famansforetag/beraknadittgransbelopp.4.4a54dc8b19aa6175a152359.html">Skatteverket om hur du beräknar gränsbeloppet</a></li>
                     <li><a href="https://www.skatteverket.se/foretag/drivaforetag/foretagsformer/famansforetag/beloppochprocentsatser.4.34f3b0b713e2cf5455b7288.html">Skatteverkets belopp och procentsatser för K10</a></li>
