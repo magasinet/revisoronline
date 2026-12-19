@@ -3,6 +3,10 @@ const RULES = {
   2027: { base: 333_600, deduction: 667_200, interestRate: 0.1188 },
 };
 
+export function basicAllowance(year) {
+  return RULES[year].base;
+}
+
 const round = value => Math.round(value * 100) / 100;
 
 export function estimate({ year, ownership, payroll, relatedSalary, saved, shareCost }) {
@@ -15,7 +19,7 @@ export function estimate({ year, ownership, payroll, relatedSalary, saved, share
   }
 
   const rule = RULES[year];
-  const base = round(rule.base * ownership / 100);
+  const base = round(basicAllowance(year) * ownership / 100);
   const payrollShare = payroll * ownership / 100;
   const salaryLimit = relatedSalary * 50;
   const salaryAllowance = round(Math.min(Math.max(0, payrollShare - rule.deduction) / 2, salaryLimit));

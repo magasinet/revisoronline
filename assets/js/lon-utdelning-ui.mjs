@@ -1,5 +1,9 @@
+import { basicAllowance } from "./gransbelopp.mjs";
 import { estimate } from "./lon-utdelning.mjs";
 
+const year = document.querySelector("#comparison-year");
+const baseAmount = document.querySelector("#dividend-base-amount");
+const baseFormat = new Intl.NumberFormat("sv-SE");
 const fields = document.querySelector("#comparison-fields");
 const scope = document.querySelector("#comparison-scope");
 const result = document.querySelector("#comparison-result");
@@ -21,7 +25,7 @@ function update(announce = false) {
     return;
   }
   const values = estimate({
-    year: Number(document.querySelector("#comparison-year").value),
+    year: Number(year.value),
     budget: amount("company-budget"),
     salaryTaxPercent: amount("extra-salary-tax"),
     allowance: amount("dividend-allowance"),
@@ -55,6 +59,12 @@ for (const control of [fields, scope]) {
   control.addEventListener("input", () => update());
   control.addEventListener("change", () => update(true));
 }
+function updateBaseAmount() {
+  baseAmount.textContent = `Grundbelopp ${year.value}: ${baseFormat.format(basicAllowance(Number(year.value)))} kr`;
+}
+
+year.addEventListener("change", updateBaseAmount);
+updateBaseAmount();
 scope.disabled = false;
 fields.disabled = false;
 update();
